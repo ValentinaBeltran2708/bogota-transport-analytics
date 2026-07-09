@@ -1,0 +1,30 @@
+﻿indicators:
+  transit_access:
+    label_es: "Accesibilidad a transporte publico"
+    direction: "positive"
+    default_weight: 0.30
+    field: "transit_score"
+
+  social_vulnerability:
+    label_es: "Vulnerabilidad social"
+    direction: "positive"
+    default_weight: 0.25
+    field: "vulnerability_score"
+
+  road_safety:
+    label_es: "Seguridad vial"
+    direction: "negative"
+    default_weight: 0.20
+    field: "crash_risk_score"
+
+  bike_access:
+    label_es: "Cobertura cicloinfraestructura"
+    direction: "positive"
+    default_weight: 0.15
+    field: "bike_score"
+
+  climate_risk:
+    label_es: "Riesgo climatico"
+    direction: "negative"
+    default_weight: 0.10
+    field: "climate_risk_score"

@@ -1,0 +1,9 @@
+﻿* text=auto eol=lf
+*.geojson text
+*.json text
+*.py text
+*.js text
+*.html text
+*.css text
+*.md text
+*.yml text
