@@ -1,0 +1,9 @@
+﻿default_scenario: "base"
+
+scenarios:
+  base:
+    transit_access: 0.30
+    social_vulnerability: 0.25
+    road_safety: 0.20
+    bike_access: 0.15
+    climate_risk: 0.10

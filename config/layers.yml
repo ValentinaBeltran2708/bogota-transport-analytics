@@ -1,0 +1,11 @@
+﻿layers:
+  boundary:
+    file: "data/sample/bogota_boundary.geojson"
+    type: "polygon"
+    label_es: "Limite Bogota"
+
+  hexagons:
+    file: "data/processed/hexagons.geojson"
+    type: "polygon"
+    label_es: "Hexagonos H3"
+    status: "pending"

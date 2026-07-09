@@ -1,0 +1,21 @@
+﻿{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Bogota (placeholder)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-74.22, 4.48],
+            [-74.22, 4.83],
+            [-73.99, 4.83],
+            [-73.99, 4.48],
+            [-74.22, 4.48]
+          ]
+        ]
+      }
+    }
+  ]
+}
